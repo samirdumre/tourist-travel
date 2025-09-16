@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 function Team() {
   return (
@@ -11,7 +12,7 @@ function Team() {
           <nav aria-label="breadcrumb">
             <ol className="breadcrumb justify-content-center">
               <li className="breadcrumb-item">
-                <a href="/">Home</a>
+                <Link to="/">Home</Link>
               </li>
               <li
                 className="breadcrumb-item text-white active"
@@ -44,19 +45,13 @@ function Team() {
                 className="position-relative d-flex justify-content-center"
                 style={{ marginTop: "-19px" }}
               >
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-facebook-f" />
-                </a>
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-twitter" />
-                </a>
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-instagram" />
-                </a>
+                <button className="btn btn-square mx-1" type="button" aria-label="Facebook"><i className="fab fa-facebook-f" /></button>
+                <button className="btn btn-square mx-1" type="button" aria-label="Twitter"><i className="fab fa-twitter" /></button>
+                <button className="btn btn-square mx-1" type="button" aria-label="Instagram"><i className="fab fa-instagram" /></button>
               </div>
               <div className="text-center p-4">
-                <h5 className="mb-0">Full Name</h5>
-                <small>Designation</small>
+                <h5 className="mb-0">Ang Dorje Sherpa</h5>
+                <small>Senior Trek Leader</small>
               </div>
             </div>
           </div>
@@ -69,19 +64,13 @@ function Team() {
                 className="position-relative d-flex justify-content-center"
                 style={{ marginTop: "-19px" }}
               >
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-facebook-f" />
-                </a>
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-twitter" />
-                </a>
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-instagram" />
-                </a>
+                <button className="btn btn-square mx-1" type="button" aria-label="Facebook"><i className="fab fa-facebook-f" /></button>
+                <button className="btn btn-square mx-1" type="button" aria-label="Twitter"><i className="fab fa-twitter" /></button>
+                <button className="btn btn-square mx-1" type="button" aria-label="Instagram"><i className="fab fa-instagram" /></button>
               </div>
               <div className="text-center p-4">
-                <h5 className="mb-0">Full Name</h5>
-                <small>Designation</small>
+                <h5 className="mb-0">Sita Rai</h5>
+                <small>Cultural &amp; City Guide</small>
               </div>
             </div>
           </div>
@@ -94,19 +83,13 @@ function Team() {
                 className="position-relative d-flex justify-content-center"
                 style={{ marginTop: "-19px" }}
               >
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-facebook-f" />
-                </a>
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-twitter" />
-                </a>
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-instagram" />
-                </a>
+                <button className="btn btn-square mx-1" type="button" aria-label="Facebook"><i className="fab fa-facebook-f" /></button>
+                <button className="btn btn-square mx-1" type="button" aria-label="Twitter"><i className="fab fa-twitter" /></button>
+                <button className="btn btn-square mx-1" type="button" aria-label="Instagram"><i className="fab fa-instagram" /></button>
               </div>
               <div className="text-center p-4">
-                <h5 className="mb-0">Full Name</h5>
-                <small>Designation</small>
+                <h5 className="mb-0">Pasang Lama</h5>
+                <small>Mountain Guide</small>
               </div>
             </div>
           </div>
@@ -119,19 +102,13 @@ function Team() {
                 className="position-relative d-flex justify-content-center"
                 style={{ marginTop: "-19px" }}
               >
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-facebook-f" />
-                </a>
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-twitter" />
-                </a>
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-instagram" />
-                </a>
+                <button className="btn btn-square mx-1" type="button" aria-label="Facebook"><i className="fab fa-facebook-f" /></button>
+                <button className="btn btn-square mx-1" type="button" aria-label="Twitter"><i className="fab fa-twitter" /></button>
+                <button className="btn btn-square mx-1" type="button" aria-label="Instagram"><i className="fab fa-instagram" /></button>
               </div>
               <div className="text-center p-4">
-                <h5 className="mb-0">Full Name</h5>
-                <small>Designation</small>
+                <h5 className="mb-0">Anita Gurung</h5>
+                <small>Trip Planner</small>
               </div>
             </div>
           </div>
@@ -144,19 +121,13 @@ function Team() {
                 className="position-relative d-flex justify-content-center"
                 style={{ marginTop: "-19px" }}
               >
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-facebook-f" />
-                </a>
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-twitter" />
-                </a>
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-instagram" />
-                </a>
+                <button className="btn btn-square mx-1" type="button" aria-label="Facebook"><i className="fab fa-facebook-f" /></button>
+                <button className="btn btn-square mx-1" type="button" aria-label="Twitter"><i className="fab fa-twitter" /></button>
+                <button className="btn btn-square mx-1" type="button" aria-label="Instagram"><i className="fab fa-instagram" /></button>
               </div>
               <div className="text-center p-4">
-                <h5 className="mb-0">Full Name</h5>
-                <small>Designation</small>
+                <h5 className="mb-0">Bikash Thapa</h5>
+                <small>Rafting Instructor</small>
               </div>
             </div>
           </div>
@@ -169,19 +140,13 @@ function Team() {
                 className="position-relative d-flex justify-content-center"
                 style={{ marginTop: "-19px" }}
               >
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-facebook-f" />
-                </a>
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-twitter" />
-                </a>
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-instagram" />
-                </a>
+                <button className="btn btn-square mx-1" type="button" aria-label="Facebook"><i className="fab fa-facebook-f" /></button>
+                <button className="btn btn-square mx-1" type="button" aria-label="Twitter"><i className="fab fa-twitter" /></button>
+                <button className="btn btn-square mx-1" type="button" aria-label="Instagram"><i className="fab fa-instagram" /></button>
               </div>
               <div className="text-center p-4">
-                <h5 className="mb-0">Full Name</h5>
-                <small>Designation</small>
+                <h5 className="mb-0">Namrata Shrestha</h5>
+                <small>Wildlife Naturalist</small>
               </div>
             </div>
           </div>
@@ -194,19 +159,13 @@ function Team() {
                 className="position-relative d-flex justify-content-center"
                 style={{ marginTop: "-19px" }}
               >
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-facebook-f" />
-                </a>
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-twitter" />
-                </a>
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-instagram" />
-                </a>
+                <button className="btn btn-square mx-1" type="button" aria-label="Facebook"><i className="fab fa-facebook-f" /></button>
+                <button className="btn btn-square mx-1" type="button" aria-label="Twitter"><i className="fab fa-twitter" /></button>
+                <button className="btn btn-square mx-1" type="button" aria-label="Instagram"><i className="fab fa-instagram" /></button>
               </div>
               <div className="text-center p-4">
-                <h5 className="mb-0">Full Name</h5>
-                <small>Designation</small>
+                <h5 className="mb-0">Tsering Dolma</h5>
+                <small>Logistics Coordinator</small>
               </div>
             </div>
           </div>
@@ -219,19 +178,13 @@ function Team() {
                 className="position-relative d-flex justify-content-center"
                 style={{ marginTop: "-19px" }}
               >
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-facebook-f" />
-                </a>
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-twitter" />
-                </a>
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-instagram" />
-                </a>
+                <button className="btn btn-square mx-1" type="button" aria-label="Facebook"><i className="fab fa-facebook-f" /></button>
+                <button className="btn btn-square mx-1" type="button" aria-label="Twitter"><i className="fab fa-twitter" /></button>
+                <button className="btn btn-square mx-1" type="button" aria-label="Instagram"><i className="fab fa-instagram" /></button>
               </div>
               <div className="text-center p-4">
-                <h5 className="mb-0">Full Name</h5>
-                <small>Designation</small>
+                <h5 className="mb-0">Kamal KC</h5>
+                <small>Senior Porter</small>
               </div>
             </div>
           </div>

@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 function Booking() {
   return (
@@ -11,7 +12,7 @@ function Booking() {
           <nav aria-label="breadcrumb">
             <ol className="breadcrumb justify-content-center">
               <li className="breadcrumb-item">
-                <a href="/">Home</a>
+                <Link to="/">Home</Link>
               </li>
               <li
                 className="breadcrumb-item text-white active"
@@ -29,10 +30,8 @@ function Booking() {
       <div className="container-xxl py-5">
       <div className="container">
         <div className="text-center pb-4 wow fadeInUp" data-wow-delay="0.1s">
-          <h6 className="section-title bg-white text-center text-primary px-3">
-            Process
-          </h6>
-          <h1 className="mb-5">3 Easy Steps</h1>
+          <h6 className="section-title bg-white text-center text-primary px-3">How it works</h6>
+          <h1 className="mb-5">Plan your Nepal trip</h1>
         </div>
         <div className="row gy-5 gx-4 justify-content-center">
           <div
@@ -46,13 +45,10 @@ function Booking() {
               >
                 <i className="fa fa-globe fa-3x text-white" />
               </div>
-              <h5 className="mt-4">Choose A Destination</h5>
+              <h5 className="mt-4">Choose a destination</h5>
               <hr className="w-25 mx-auto bg-primary mb-1" />
               <hr className="w-50 mx-auto bg-primary mt-0" />
-              <p className="mb-0">
-                Tempor erat elitr rebum clita dolor diam ipsum sit diam amet
-                diam eos erat ipsum et lorem et sit sed stet lorem sit
-              </p>
+              <p className="mb-0">Pick from our top trails and experiences—Everest, Annapurna, Chitwan or a cultural city tour.</p>
             </div>
           </div>
           <div
@@ -66,13 +62,10 @@ function Booking() {
               >
                 <i className="fa fa-dollar-sign fa-3x text-white" />
               </div>
-              <h5 className="mt-4">Pay Online</h5>
+              <h5 className="mt-4">Confirm your dates</h5>
               <hr className="w-25 mx-auto bg-primary mb-1" />
               <hr className="w-50 mx-auto bg-primary mt-0" />
-              <p className="mb-0">
-                Tempor erat elitr rebum clita dolor diam ipsum sit diam amet
-                diam eos erat ipsum et lorem et sit sed stet lorem sit
-              </p>
+              <p className="mb-0">We’ll hold your preferred dates and send a secure payment link—no hidden fees.</p>
             </div>
           </div>
           <div
@@ -86,13 +79,10 @@ function Booking() {
               >
                 <i className="fa fa-plane fa-3x text-white" />
               </div>
-              <h5 className="mt-4">Fly Today</h5>
+              <h5 className="mt-4">Arrive in Nepal</h5>
               <hr className="w-25 mx-auto bg-primary mb-1" />
               <hr className="w-50 mx-auto bg-primary mt-0" />
-              <p className="mb-0">
-                Tempor erat elitr rebum clita dolor diam ipsum sit diam amet
-                diam eos erat ipsum et lorem et sit sed stet lorem sit
-              </p>
+              <p className="mb-0">Our team greets you at Tribhuvan International Airport and takes care of the rest.</p>
             </div>
           </div>
         </div>
@@ -106,22 +96,13 @@ function Booking() {
           <div className="row g-5 align-items-center">
             <div className="col-md-6 text-white">
               <h6 className="text-white text-uppercase">Booking</h6>
-              <h1 className="text-white mb-4">Online Booking</h1>
-              <p className="mb-4">
-                Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit.
-                Aliqu diam amet diam et eos. Clita erat ipsum et lorem et sit.
-              </p>
-              <p className="mb-4">
-                Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit.
-                Aliqu diam amet diam et eos. Clita erat ipsum et lorem et sit,
-                sed stet lorem sit clita duo justo magna dolore erat amet
-              </p>
-              <a className="btn btn-outline-light py-3 px-5 mt-2" href="">
-                Read More
-              </a>
+              <h1 className="text-white mb-4">Book with confidence</h1>
+              <p className="mb-4">We’re a locally owned agency based in Thamel, Kathmandu. Licensed guides, reliable teahouse partners, and 24/7 support during your trip.</p>
+              <p className="mb-4">Not sure which trek suits you? Talk to a specialist and we’ll tailor the itinerary to your fitness, timeframe, and interests.</p>
+              <Link className="btn btn-outline-light py-3 px-5 mt-2" to="/about">Learn more</Link>
             </div>
             <div className="col-md-6">
-              <h1 className="text-white mb-4">Book A Tour</h1>
+              <h1 className="text-white mb-4">Book a tour</h1>
               <form>
                 <div className="row g-3">
                   <div className="col-md-6">
@@ -165,13 +146,12 @@ function Booking() {
                   </div>
                   <div className="col-md-6">
                     <div className="form-floating">
-                      <select
-                        className="form-select bg-transparent"
-                        id="select1"
-                      >
-                        <option value={1}>Destination 1</option>
-                        <option value={2}>Destination 2</option>
-                        <option value={3}>Destination 3</option>
+                      <select className="form-select bg-transparent" id="select1" defaultValue="">
+                        <option value="" disabled>Choose a destination</option>
+                        <option value="everest">Everest Base Camp Trek</option>
+                        <option value="annapurna">Annapurna Panorama Trek</option>
+                        <option value="chitwan">Chitwan Wildlife Safari</option>
+                        <option value="kathmandu">Kathmandu Heritage Tour</option>
                       </select>
                       <label htmlFor="select1">Destination</label>
                     </div>

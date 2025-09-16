@@ -29,15 +29,15 @@ function Header() {
           >
             <small className="me-3 text-light">
               <i className="fa fa-map-marker-alt me-2" />
-              123 Street, New York, USA
+              Thamel, Kathmandu 44600, Nepal
             </small>
             <small className="me-3 text-light">
               <i className="fa fa-phone-alt me-2" />
-              +012 345 6789
+              +977 980-1234567
             </small>
             <small className="text-light">
               <i className="fa fa-envelope-open me-2" />
-              info@example.com
+              hello@nepaltrails.com
             </small>
           </div>
         </div>
@@ -46,36 +46,21 @@ function Header() {
             className="d-inline-flex align-items-center"
             style={{ height: 45 }}
           >
-            <a
-              className="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2"
-              to=""
-            >
+            <button className="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2" type="button" aria-label="Twitter">
               <i className="fab fa-twitter fw-normal" />
-            </a>
-            <a
-              className="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2"
-              to=""
-            >
+            </button>
+            <button className="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2" type="button" aria-label="Facebook">
               <i className="fab fa-facebook-f fw-normal" />
-            </a>
-            <a
-              className="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2"
-              to=""
-            >
+            </button>
+            <button className="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2" type="button" aria-label="LinkedIn">
               <i className="fab fa-linkedin-in fw-normal" />
-            </a>
-            <a
-              className="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2"
-              to=""
-            >
+            </button>
+            <button className="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2" type="button" aria-label="Instagram">
               <i className="fab fa-instagram fw-normal" />
-            </a>
-            <a
-              className="btn btn-sm btn-outline-light btn-sm-square rounded-circle"
-              to=""
-            >
+            </button>
+            <button className="btn btn-sm btn-outline-light btn-sm-square rounded-circle" type="button" aria-label="YouTube">
               <i className="fab fa-youtube fw-normal" />
-            </a>
+            </button>
           </div>
         </div>
       </div>
@@ -87,7 +72,7 @@ function Header() {
         <Link to="/" className="navbar-brand p-0">
           <h1 className="text-primary m-0">
             <i className="fa fa-map-marker-alt me-3" />
-            Tourist
+            Nepal Trails
           </h1>
           {/* <img src="img/logo.png" alt="Logo"> */}
         </Link>
@@ -104,47 +89,43 @@ function Header() {
             <Link to="/" className="nav-item nav-link">
               Home
             </Link>
-            <Link to="/About" className="nav-item nav-link">
+            <Link to="/about" className="nav-item nav-link">
               About
             </Link>
-            <Link to="/Services" className="nav-item nav-link">
+            <Link to="/services" className="nav-item nav-link">
               Services
             </Link>
-            <Link to="/Packages" className="nav-item nav-link">
+            <Link to="/packages" className="nav-item nav-link">
               Packages
             </Link>
-            <div className="nav-item dropdown">
-              <Link
-                to="#"
-                className="nav-link dropdown-toggle"
-                data-bs-toggle="dropdown"
-              >
+            {/* <div className="nav-item dropdown">
+              <button className="nav-link dropdown-toggle btn btn-link" data-bs-toggle="dropdown" type="button">
                 Pages
-              </Link>
+              </button>
               <div className="dropdown-menu m-0">
-                <Link to="/Destination" className="dropdown-item">
+                <Link to="/destination" className="dropdown-item">
                   Destination
                 </Link>
-                <Link to="/Booking" className="dropdown-item">
+                <Link to="/booking" className="dropdown-item">
                   Booking
                 </Link>
-                <Link to="/Team" className="dropdown-item">
+                <Link to="/team" className="dropdown-item">
                   Travel Guides
                 </Link>
-                <Link to="/Testimonial" className="dropdown-item">
+                <Link to="/testimonial" className="dropdown-item">
                   Testimonial
                 </Link>
-                <Link to="/Error" className="dropdown-item">
+                <Link to="/error" className="dropdown-item">
                   404 Page
                 </Link>
               </div>
-            </div>
-            <Link to="/Contact" className="nav-item nav-link">
+            </div> */}
+            <Link to="/contact" className="nav-item nav-link">
               Contact
             </Link>
           </div>
-          <Link to="/" className="btn btn-primary rounded-pill py-2 px-4">
-            Register
+          <Link to="/booking" className="btn btn-primary rounded-pill py-2 px-4">
+            Plan a Trip
           </Link>
         </div>
       </nav>

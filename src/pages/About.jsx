@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 function About() {
   return (
@@ -7,13 +8,11 @@ function About() {
     <div className="container py-5">
       <div className="row justify-content-center py-5">
         <div className="col-lg-10 pt-lg-5 mt-lg-5 text-center">
-          <h1 className="display-3 text-white animated slideInDown">
-            About Us
-          </h1>
+          <h1 className="display-3 text-white animated slideInDown">About Us</h1>
           <nav aria-label="breadcrumb">
             <ol className="breadcrumb justify-content-center">
               <li className="breadcrumb-item">
-                <a href="/">Home</a>
+                <Link to="/">Home</Link>
               </li>
               {/* <li className="breadcrumb-item">
                 <a href="/Pages">Pages</a>
@@ -43,69 +42,56 @@ function About() {
             <div className="position-relative h-100">
               <img
                 className="img-fluid position-absolute w-100 h-100"
-                src="assets/img/about.jpg"
+                src="assets/img/tourist.jpg"
                 alt=""
                 style={{ objectFit: "cover" }}
               />
             </div>
           </div>
           <div className="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
-            <h6 className="section-title bg-white text-start text-primary pe-3">
-              About Us
-            </h6>
-            <h1 className="mb-4">
-              Welcome to <span className="text-primary">Tourist</span>
-            </h1>
-            <p className="mb-4">
-              Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu
-              diam amet diam et eos. Clita erat ipsum et lorem et sit.
-            </p>
-            <p className="mb-4">
-              Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu
-              diam amet diam et eos. Clita erat ipsum et lorem et sit, sed stet
-              lorem sit clita duo justo magna dolore erat amet
-            </p>
+            <h6 className="section-title bg-white text-start text-primary pe-3">About Us</h6>
+            <h1 className="mb-4">Welcome to <span className="text-primary">Nepal Trails</span></h1>
+            <p className="mb-4">We’re a locally owned, Kathmandu-based travel company crafting meaningful journeys across Nepal. With licensed guides, trusted teahouse partners, and a safety-first mindset, we handle the details so you can enjoy the mountains.</p>
+            <p className="mb-4">From iconic treks like Everest and Annapurna to wildlife safaris in Chitwan and cultural walks in the Kathmandu Valley, our itineraries are tailored to your pace and interests.</p>
             <div className="row gy-2 gx-4 mb-4">
               <div className="col-sm-6">
                 <p className="mb-0">
                   <i className="fa fa-arrow-right text-primary me-2" />
-                  First Class Flights
+                  Guided Himalayan Treks
                 </p>
               </div>
               <div className="col-sm-6">
                 <p className="mb-0">
                   <i className="fa fa-arrow-right text-primary me-2" />
-                  Handpicked Hotels
+                  Handpicked Hotels &amp; Teahouses
                 </p>
               </div>
               <div className="col-sm-6">
                 <p className="mb-0">
                   <i className="fa fa-arrow-right text-primary me-2" />5 Star
-                  Accommodations
+                  Support &amp; Safety
                 </p>
               </div>
               <div className="col-sm-6">
                 <p className="mb-0">
                   <i className="fa fa-arrow-right text-primary me-2" />
-                  Latest Model Vehicles
+                  Reliable Private Transfers
                 </p>
               </div>
               <div className="col-sm-6">
                 <p className="mb-0">
                   <i className="fa fa-arrow-right text-primary me-2" />
-                  150 Premium City Tours
+                  Cultural City &amp; Heritage Tours
                 </p>
               </div>
               <div className="col-sm-6">
                 <p className="mb-0">
                   <i className="fa fa-arrow-right text-primary me-2" />
-                  24/7 Service
+                  24/7 Local Assistance
                 </p>
               </div>
             </div>
-            <a className="btn btn-primary py-3 px-5 mt-2" href="">
-              Read More
-            </a>
+            <Link className="btn btn-primary py-3 px-5 mt-2" to="/contact">Read More</Link>
           </div>
         </div>
       </div>
@@ -130,15 +116,9 @@ function About() {
                 className="position-relative d-flex justify-content-center"
                 style={{ marginTop: "-19px" }}
               >
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-facebook-f" />
-                </a>
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-twitter" />
-                </a>
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-instagram" />
-                </a>
+                <button className="btn btn-square mx-1" type="button" aria-label="Facebook"><i className="fab fa-facebook-f" /></button>
+                <button className="btn btn-square mx-1" type="button" aria-label="Twitter"><i className="fab fa-twitter" /></button>
+                <button className="btn btn-square mx-1" type="button" aria-label="Instagram"><i className="fab fa-instagram" /></button>
               </div>
               <div className="text-center p-4">
                 <h5 className="mb-0">Full Name</h5>
@@ -155,15 +135,9 @@ function About() {
                 className="position-relative d-flex justify-content-center"
                 style={{ marginTop: "-19px" }}
               >
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-facebook-f" />
-                </a>
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-twitter" />
-                </a>
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-instagram" />
-                </a>
+                <button className="btn btn-square mx-1" type="button" aria-label="Facebook"><i className="fab fa-facebook-f" /></button>
+                <button className="btn btn-square mx-1" type="button" aria-label="Twitter"><i className="fab fa-twitter" /></button>
+                <button className="btn btn-square mx-1" type="button" aria-label="Instagram"><i className="fab fa-instagram" /></button>
               </div>
               <div className="text-center p-4">
                 <h5 className="mb-0">Full Name</h5>
@@ -180,15 +154,9 @@ function About() {
                 className="position-relative d-flex justify-content-center"
                 style={{ marginTop: "-19px" }}
               >
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-facebook-f" />
-                </a>
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-twitter" />
-                </a>
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-instagram" />
-                </a>
+                <button className="btn btn-square mx-1" type="button" aria-label="Facebook"><i className="fab fa-facebook-f" /></button>
+                <button className="btn btn-square mx-1" type="button" aria-label="Twitter"><i className="fab fa-twitter" /></button>
+                <button className="btn btn-square mx-1" type="button" aria-label="Instagram"><i className="fab fa-instagram" /></button>
               </div>
               <div className="text-center p-4">
                 <h5 className="mb-0">Full Name</h5>
@@ -205,15 +173,9 @@ function About() {
                 className="position-relative d-flex justify-content-center"
                 style={{ marginTop: "-19px" }}
               >
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-facebook-f" />
-                </a>
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-twitter" />
-                </a>
-                <a className="btn btn-square mx-1" href="">
-                  <i className="fab fa-instagram" />
-                </a>
+                <button className="btn btn-square mx-1" type="button" aria-label="Facebook"><i className="fab fa-facebook-f" /></button>
+                <button className="btn btn-square mx-1" type="button" aria-label="Twitter"><i className="fab fa-twitter" /></button>
+                <button className="btn btn-square mx-1" type="button" aria-label="Instagram"><i className="fab fa-instagram" /></button>
               </div>
               <div className="text-center p-4">
                 <h5 className="mb-0">Full Name</h5>

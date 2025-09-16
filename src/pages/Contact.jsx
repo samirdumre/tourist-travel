@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 function Contact() {
   return (
@@ -13,7 +14,7 @@ function Contact() {
           <nav aria-label="breadcrumb">
             <ol className="breadcrumb justify-content-center">
               <li className="breadcrumb-item">
-                <a href="/">Home</a>
+                <Link to="/">Home</Link>
               </li>
               <li
                 className="breadcrumb-item text-white active"
@@ -38,10 +39,10 @@ function Contact() {
         </div>
         <div className="row g-4">
           <div className="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-            <h5>Get In Touch</h5>
+            <h5>Get in touch</h5>
             <p className="mb-4">
-              Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu
-              diam amet diam et eos
+              We’re based in Thamel, Kathmandu and respond within 24 hours.
+              Reach out for custom itineraries, permits, and local advice.
             </p>
             <div className="d-flex align-items-center mb-4">
               <div
@@ -52,7 +53,7 @@ function Contact() {
               </div>
               <div className="ms-3">
                 <h5 className="text-primary">Office</h5>
-                <p className="mb-0">123 Street, New York, USA</p>
+                <p className="mb-0">Thamel, Kathmandu 44600, Nepal</p>
               </div>
             </div>
             <div className="d-flex align-items-center mb-4">
@@ -64,7 +65,7 @@ function Contact() {
               </div>
               <div className="ms-3">
                 <h5 className="text-primary">Mobile</h5>
-                <p className="mb-0">+012 345 67890</p>
+                <p className="mb-0">+977 980-1234567 (WhatsApp)</p>
               </div>
             </div>
             <div className="d-flex align-items-center">
@@ -76,16 +77,17 @@ function Contact() {
               </div>
               <div className="ms-3">
                 <h5 className="text-primary">Email</h5>
-                <p className="mb-0">info@example.com</p>
+                <p className="mb-0">hello@nepaltrails.com</p>
               </div>
             </div>
           </div>
           <div className="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
             <iframe
               className="position-relative rounded w-100 h-100"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3001156.4288297426!2d-78.01371936852176!3d42.72876761954724!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4ccc4bf0f123a5a9%3A0xddcfc6c1de189567!2sNew%20York%2C%20USA!5e0!3m2!1sen!2sbd!4v1603794290143!5m2!1sen!2sbd"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7067.271530955287!2d85.309563!3d27.716742!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb19a4f1a3f9b5%3A0x44a68b9b4a30a3c6!2sThamel%2C%20Kathmandu%2044600%2C%20Nepal!5e0!3m2!1sen!2snp!4v1700000000000"
               frameBorder={0}
               style={{ minHeight: 300, border: 0 }}
+              title="Map of Thamel, Kathmandu, Nepal"
               allowFullScreen=""
               aria-hidden="false"
               tabIndex={0}

@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 export default function Footer() {
   return (
@@ -12,49 +13,39 @@ export default function Footer() {
         <div className="row g-5">
           <div className="col-lg-3 col-md-6">
             <h4 className="text-white mb-3">Company</h4>
-            <a className="btn btn-link" href="/">
-              About Us
-            </a>
-            <a className="btn btn-link" href="/">
-              Contact Us
-            </a>
-            <a className="btn btn-link" href="/">
-              Privacy Policy
-            </a>
-            <a className="btn btn-link" href="/">
-              Terms &amp; Condition
-            </a>
-            <a className="btn btn-link" href="/">
-              FAQs &amp; Help
-            </a>
+            <Link className="btn btn-link" to="/about">About Us</Link>
+            <Link className="btn btn-link" to="/contact">Contact Us</Link>
+            <button className="btn btn-link" type="button">Privacy Policy</button>
+            <button className="btn btn-link" type="button">Terms &amp; Conditions</button>
+            <button className="btn btn-link" type="button">FAQs &amp; Help</button>
           </div>
           <div className="col-lg-3 col-md-6">
             <h4 className="text-white mb-3">Contact</h4>
             <p className="mb-2">
               <i className="fa fa-map-marker-alt me-3" />
-              123 Street, New York, USA
+              Thamel, Kathmandu 44600, Nepal
             </p>
             <p className="mb-2">
               <i className="fa fa-phone-alt me-3" />
-              +012 345 67890
+              +977 980-1234567
             </p>
             <p className="mb-2">
               <i className="fa fa-envelope me-3" />
-              info@example.com
+              hello@nepaltrails.com
             </p>
             <div className="d-flex pt-2">
-              <a className="btn btn-outline-light btn-social" href="/">
+              <button className="btn btn-outline-light btn-social" type="button" aria-label="Twitter">
                 <i className="fab fa-twitter" />
-              </a>
-              <a className="btn btn-outline-light btn-social" href="/">
+              </button>
+              <button className="btn btn-outline-light btn-social" type="button" aria-label="Facebook">
                 <i className="fab fa-facebook-f" />
-              </a>
-              <a className="btn btn-outline-light btn-social" href="">
+              </button>
+              <button className="btn btn-outline-light btn-social" type="button" aria-label="YouTube">
                 <i className="fab fa-youtube" />
-              </a>
-              <a className="btn btn-outline-light btn-social" href="">
+              </button>
+              <button className="btn btn-outline-light btn-social" type="button" aria-label="LinkedIn">
                 <i className="fab fa-linkedin-in" />
-              </a>
+              </button>
             </div>
           </div>
           <div className="col-lg-3 col-md-6">
@@ -106,7 +97,7 @@ export default function Footer() {
           </div>
           <div className="col-lg-3 col-md-6">
             <h4 className="text-white mb-3">Newsletter</h4>
-            <p>Dolor amet sit justo amet elitr clita ipsum elitr est.</p>
+            <p>Travel tips, seasonal offers, and trekking updates from Nepal—no spam.</p>
             <div
               className="position-relative mx-auto"
               style={{ maxWidth: 400 }}
@@ -131,21 +122,15 @@ export default function Footer() {
           <div className="row">
             <div className="col-md-6 text-center text-md-start mb-3 mb-md-0">
               ©{" "}
-              <a className="border-bottom" href="#">
-                Your Site Name
-              </a>
-              , All Right Reserved.
-              Designed By{" "}
-              <a className="border-bottom" href="https://github.com/ParasSalunke">
-                Paras Salunke
-              </a>
+              <span className="border-bottom">Nepal Trails</span>, All Rights Reserved.
+              Designed by <a className="border-bottom" href="https://atomikweb.com">AtomikWeb</a>
             </div>
             <div className="col-md-6 text-center text-md-end">
               <div className="footer-menu">
-                <a href="/">Home</a>
-                <a href="/">Cookies</a>
-                <a href="/">Help</a>
-                <a href="/">FQAs</a>
+                <Link to="/">Home</Link>
+                <button className="btn btn-link p-0 ms-3" type="button">Cookies</button>
+                <button className="btn btn-link p-0 ms-3" type="button">Help</button>
+                <button className="btn btn-link p-0 ms-3" type="button">FAQs</button>
               </div>
             </div>
           </div>
