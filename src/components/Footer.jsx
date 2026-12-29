@@ -123,7 +123,18 @@ export default function Footer() {
             <div className="col-md-6 text-center text-md-start mb-3 mb-md-0">
               ©{" "}
               <span className="border-bottom">Nepal Trails</span>, All Rights Reserved.
-              Designed by <a className="border-bottom" href="https://atomikweb.com">AtomikWeb</a>
+              <div className="developer-credit mt-2">
+                Developed by{' '}
+                <a
+                  className="d-inline-flex align-items-center gap-2"
+                  href="https://www.atomiktechnologies.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img src={`${process.env.PUBLIC_URL}/assets/img/atomik-technologies.svg`} alt="" width="20" height="20" />
+                  Atomik Technologies
+                </a>
+              </div>
             </div>
             <div className="col-md-6 text-center text-md-end">
               <div className="footer-menu">
